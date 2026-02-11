@@ -1,0 +1,4 @@
+GROWI_DEFAULT_APP_NAME=test-app
+GROWI_APP_NAME_1=test-app
+GROWI_BASE_URL_1=https://test-growi.example.com
+GROWI_API_TOKEN_1=test-token-12345
